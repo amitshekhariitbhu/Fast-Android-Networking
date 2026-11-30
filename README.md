@@ -20,16 +20,29 @@ Fast Android Networking Library takes care of each and everything. So you don't 
 
 ## About me
 
-Hi, I am [**Amit Shekhar**](https://amitshekhar.me), I have mentored many developers, and their efforts landed them high-paying tech jobs, helped many tech companies in solving their unique problems, and created many open-source libraries being used by top companies. I am passionate about sharing knowledge through open-source, blogs, and videos.
+Hi, I am Amit Shekhar, Founder @ [Outcome School](https://outcomeschool.com) • IIT 2010-14 • I have taught and mentored many developers, and their efforts landed them high-paying tech jobs, helped many tech companies in solving their unique problems, and created many open-source libraries being used by top companies. I am passionate about sharing knowledge through open-source, blogs, and videos.
 
-You can connect with me on:
+### Follow Amit Shekhar
 
-- [Twitter](https://twitter.com/amitiitbhu)
-- [YouTube](https://www.youtube.com/@amitshekhar)
+- [X/Twitter](https://twitter.com/amitiitbhu)
 - [LinkedIn](https://www.linkedin.com/in/amit-shekhar-iitbhu)
 - [GitHub](https://github.com/amitshekhariitbhu)
 
-## [My Personal Blog - amitshekhar.me](https://amitshekhar.me/blog) - High-quality content to learn Android concepts.
+### Follow Outcome School
+
+- [YouTube](https://youtube.com/@OutcomeSchool)
+- [X/Twitter](https://x.com/outcome_school)
+- [LinkedIn](https://www.linkedin.com/company/outcomeschool)
+- [GitHub](http://github.com/OutcomeSchool)
+
+## I teach at Outcome School
+
+- [AI and Machine Learning](https://outcomeschool.com/program/ai-and-machine-learning)
+- [Android](https://outcomeschool.com/program/android)
+
+Join Outcome School and get a high-paying tech job: [Outcome School](https://outcomeschool.com)
+
+## [Outcome School Blog](https://outcomeschool.com/blog) - High-quality content to learn Android concepts.
 
 ### RxJava2 Support, [check here](https://amitshekhariitbhu.github.io/Fast-Android-Networking/rxjava2_support.html).
 
@@ -48,10 +61,26 @@ Fast Android Networking Library supports Android 2.3 (Gingerbread) and later.
 
 ## Using Fast Android Networking Library in your application
 
-Add this in your build.gradle
+Add this in your `settings.gradle`:
 ```groovy
-implementation 'com.amitshekhar.android:android-networking:1.0.2'
+maven { url 'https://jitpack.io' }
 ```
+
+If you are using `settings.gradle.kts`, add the following:
+```kotlin
+maven { setUrl("https://jitpack.io") }
+```
+
+Add this in your `build.gradle`
+```groovy
+implementation 'com.github.amitshekhariitbhu.Fast-Android-Networking:android-networking:1.0.4'
+```
+
+If you are using `build.gradle.kts`, add the following:
+```kotlin
+implementation("com.github.amitshekhariitbhu.Fast-Android-Networking:android-networking:1.0.4")
+```
+
 Do not forget to add internet permission in manifest if already not present
 ```xml
 <uses-permission android:name="android.permission.INTERNET" />
@@ -68,13 +97,46 @@ OkHttpClient okHttpClient = new OkHttpClient() .newBuilder()
                         .build();
 AndroidNetworking.initialize(getApplicationContext(),okHttpClient);                        
 ```
+
 Using the Fast Android Networking with Jackson Parser
+
+Add this in your `build.gradle`
 ```groovy
-implementation 'com.amitshekhar.android:jackson-android-networking:1.0.2'
+implementation 'com.github.amitshekhariitbhu.Fast-Android-Networking:jackson-android-networking:1.0.4'
 ```
+
+If you are using `build.gradle.kts`, add the following:
+```kotlin
+implementation("com.github.amitshekhariitbhu.Fast-Android-Networking:jackson-android-networking:1.0.4")
+```
+
 ```java
 // Then set the JacksonParserFactory like below
 AndroidNetworking.setParserFactory(new JacksonParserFactory());
+```
+
+Using the Fast Android Networking with RxJava2
+
+Add this in your `build.gradle`
+```groovy
+implementation 'com.github.amitshekhariitbhu.Fast-Android-Networking:rx2-android-networking:1.0.4'
+```
+
+If you are using `build.gradle.kts`, add the following:
+```kotlin
+implementation("com.github.amitshekhariitbhu.Fast-Android-Networking:rx2-android-networking:1.0.4")
+```
+
+Using the Fast Android Networking with RxJava
+
+Add this in your `build.gradle`
+```groovy
+implementation 'com.github.amitshekhariitbhu.Fast-Android-Networking:rx-android-networking:1.0.4'
+```
+
+If you are using `build.gradle.kts`, add the following:
+```kotlin
+implementation("com.github.amitshekhariitbhu.Fast-Android-Networking:rx-android-networking:1.0.4")
 ```
 
 ### Making a GET Request
@@ -633,7 +695,7 @@ As it uses [OkHttp](http://square.github.io/okhttp/) as a networking layer, it s
 
 ### License
 ```
-   Copyright (C) 2022 Amit Shekhar
+   Copyright (C) 2024 Amit Shekhar
 
    Licensed under the Apache License, Version 2.0 (the "License");
    you may not use this file except in compliance with the License.
